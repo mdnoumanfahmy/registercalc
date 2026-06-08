@@ -1,0 +1,50 @@
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-12 text-center">
+      <p>Hello, I'm Register Calculator</p>
+      <h1>{{ firstValue }}{{ secondValue }}{{ thirdValue }} = {{ finalValue }}</h1>
+    </div>
+    <div class="col-4">
+      <button class="btn w-100 black" [ngClass]="{'black-bg': firstValue == 0}" (click)="firstFn(0)">Black</button>
+      <button class="btn w-100 brown" [ngClass]="{'brown-bg': firstValue == 1}" (click)="firstFn(1)">Brown</button>
+      <button class="btn w-100 red" [ngClass]="{'red-bg': firstValue == 2}" (click)="firstFn(2)">Red</button>
+      <button class="btn w-100 orange" [ngClass]="{'orange-bg': firstValue == 3}" (click)="firstFn(3)">Orange</button>
+      <button class="btn w-100 yellow" [ngClass]="{'yellow-bg': firstValue == 4}" (click)="firstFn(4)">Yellow</button>
+      <button class="btn w-100 green" [ngClass]="{'green-bg': firstValue == 5}" (click)="firstFn(5)">Green</button>
+      <button class="btn w-100 blue" [ngClass]="{'blue-bg': firstValue == 6}" (click)="firstFn(6)">Blue</button>
+      <button class="btn w-100 violet" [ngClass]="{'violet-bg': firstValue == 7}" (click)="firstFn(7)">Violet</button>
+      <button class="btn w-100 gray" [ngClass]="{'gray-bg': firstValue == 8}" (click)="firstFn(8)">Gray</button>
+      <button class="btn w-100 white" [ngClass]="{'white-bg': firstValue == 9}" (click)="firstFn(9)">White</button>
+    </div>
+    <div class="col-4">
+      <button class="btn w-100 black" [ngClass]="{'black-bg': secondValue == 0}" (click)="secondFn(0)">Black</button>
+      <button class="btn w-100 brown" [ngClass]="{'brown-bg': secondValue == 1}" (click)="secondFn(1)">Brown</button>
+      <button class="btn w-100 red" [ngClass]="{'red-bg': secondValue == 2}" (click)="secondFn(2)">Red</button>
+      <button class="btn w-100 orange" [ngClass]="{'orange-bg': secondValue == 3}" (click)="secondFn(3)">Orange</button>
+      <button class="btn w-100 yellow" [ngClass]="{'yellow-bg': secondValue == 4}" (click)="secondFn(4)">Yellow</button>
+      <button class="btn w-100 green" [ngClass]="{'green-bg': secondValue == 5}" (click)="secondFn(5)">Green</button>
+      <button class="btn w-100 blue" [ngClass]="{'blue-bg': secondValue == 6}" (click)="secondFn(6)">Blue</button>
+      <button class="btn w-100 violet" [ngClass]="{'violet-bg': secondValue == 7}" (click)="secondFn(7)">Violet</button>
+      <button class="btn w-100 gray" [ngClass]="{'gray-bg': secondValue == 8}" (click)="secondFn(8)">Gray</button>
+      <button class="btn w-100 white" [ngClass]="{'white-bg': secondValue == 9}" (click)="secondFn(9)">White</button>
+    </div>
+    <div class="col-4">
+      <button class="btn w-100 black" [ngClass]="{'black-bg': thirdValue == ''}" (click)="thirdFn(0)">Black</button>
+      <button class="btn w-100 brown" [ngClass]="{'brown-bg': thirdValue == '0'}" (click)="thirdFn(1)">Brown</button>
+      <button class="btn w-100 red" [ngClass]="{'red-bg': thirdValue == '00'}" (click)="thirdFn(2)">Red</button>
+      <button class="btn w-100 orange" [ngClass]="{'orange-bg': thirdValue == '000'}" (click)="thirdFn(3)">Orange</button>
+      <button class="btn w-100 yellow" [ngClass]="{'yellow-bg': thirdValue == '0000'}" (click)="thirdFn(4)">Yellow</button>
+      <button class="btn w-100 green" [ngClass]="{'green-bg': thirdValue == '00000'}" (click)="thirdFn(5)">Green</button>
+      <button class="btn w-100 blue" [ngClass]="{'blue-bg': thirdValue == '000000'}" (click)="thirdFn(6)">Blue</button>
+      <button class="btn w-100 violet" [ngClass]="{'violet-bg': thirdValue == '0000000'}" (click)="thirdFn(7)">Violet</button>
+      <button class="btn w-100 gray" [ngClass]="{'gray-bg': thirdValue == '00000000'}" (click)="thirdFn(8)">Gray</button>
+      <button class="btn w-100 white" [ngClass]="{'white-bg': thirdValue == '000000000'}" (click)="thirdFn(9)">White</button>
+    </div>
+    <div class="col-md-12 text-center mt-3">
+      <button class="btn w-100" style="border: 1px solid #000000" (click)="resetFn()">Reset</button>
+
+      <p class="mt-3">Designed by Md Nouman Fahmy</p>
+    </div>
+  </div>
+</div>

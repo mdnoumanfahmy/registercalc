@@ -1,0 +1,123 @@
+.black {
+    border: 1px solid #000000;
+}
+.black-bg {
+    background-color: #000000;
+    color:#ffffff;
+}
+.black-bg:hover {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+.brown {
+    border: 1px solid #9e5f5f
+}
+.brown-bg {
+    background-color: #9e5f5f;
+    color:#ffffff;
+}
+.brown-bg:hover {
+    background-color: #9e5f5f;
+    color: #ffffff;
+}
+
+.red {
+    border: 1px solid #ff0000
+}
+.red-bg {
+    background-color: #ff0000;
+    color:#ffffff;
+}
+.red:hover {
+    background-color: #ff0000;
+    color: #ffffff;
+}
+
+.orange {
+    border: 1px solid #f8bc4c
+}
+.orange-bg {
+    background-color: #f8bc4c;
+    color:#ffffff;
+}
+.orange:hover {
+    background-color: #f8bc4c;
+    color: #ffffff;
+}
+
+.yellow {
+    border: 1px solid #ffff00
+}
+.yellow-bg {
+    background-color: #ffff00;
+    color:#ffffff;
+}
+.yellow:hover {
+    background-color: #ffff00;
+    color: #ffffff;
+}
+
+.green {
+    border: 1px solid #00ff00
+}
+.green-bg {
+    background-color: #00ff00;
+    color:#ffffff;
+}
+.green:hover {
+    background-color: #00ff00;
+    color: #ffffff;
+}
+
+.blue {
+    border: 1px solid #0000ff;
+}
+.blue-bg {
+    background-color: #0000ff;
+    color:#ffffff;
+}
+.blue:hover {
+    background-color: #0000ff;
+    color: #ffffff;
+}
+
+.violet {
+    border: 1px solid #8000FF
+}
+.violet-bg {
+    background-color: #8000FF;
+    color:#ffffff;
+}
+.violet:hover {
+    background-color: #8000FF;
+    color: #ffffff;
+}
+
+.gray {
+    border: 1px solid #666666;
+}
+.gray-bg {
+    background-color: #666666;
+    color:#ffffff;
+}
+.gray:hover {
+    background-color: #666666;
+    color: #ffffff;
+}
+
+.white {
+    border: 1px solid #aaaaaa;
+}
+.white-bg {
+    background-color: #ffffff;
+    color:#000000;
+}
+.white:hover {
+    background-color: #ffffff;
+    color: #000000;
+}
+
+
+
+
